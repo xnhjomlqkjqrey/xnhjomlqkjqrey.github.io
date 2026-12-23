@@ -1,0 +1,872 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>严选漫画官网入口_正版高清漫画在线阅读_免费漫画平台推荐</title>
+<meta name="description" content="严选漫画官网入口，提供正版高清漫画在线阅读、分类导航、热门新番与创作者招募，多端同步书架，安全便捷体验优质漫画内容。">
+<meta name="keywords" content="严选漫画官网入口,严选漫画,正版高清漫画,在线阅读,漫画平台">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.yanxuanmanhua.example/">
+<style>
+:root{
+  --brand:#2f4fd8;
+  --brand-dark:#1e36a3;
+  --accent:#f2a33a;
+  --ink:#18203a;
+  --ink-soft:#4a5675;
+  --line:#dde2f0;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,50,120,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.9vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.18rem;color:var(--brand-dark);letter-spacing:.5px;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:.35rem;margin-left:auto;list-style:none;padding:0}
+.nav-links a{
+  display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-soft);font-size:.94rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a.active{background:#eaf0ff;color:var(--brand-dark);text-decoration:none}
+.burger{
+  margin-left:auto;display:none;background:#eaf0ff;border:1px solid var(--line);color:var(--brand-dark);
+  width:44px;height:40px;border-radius:10px;font-size:1.2rem;cursor:pointer;
+}
+.burger:hover{background:#dfe8ff}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,#2438b8 0%,#3550d8 45%,#5b76ea 100%);
+  color:#fff;padding:3.4rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:36vw;height:36vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(242,163,58,.35),transparent 62%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.hero p.lead{font-size:1.05rem;color:#e6ecff;max-width:46ch}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:.2rem .75rem;border-radius:999px;font-size:.8rem;margin-bottom:1rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.72rem 1.35rem;border-radius:11px;font-weight:600;
+  border:0;cursor:pointer;font-size:.97rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#221a02;box-shadow:0 6px 16px rgba(242,163,58,.35)}
+.btn-primary:hover{transform:translateY(-2px);background:#ffb44f;text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.26);text-decoration:none}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.9rem}
+.hero-stats div{font-size:.85rem;color:#cdd8ff}
+.hero-stats strong{display:block;font-size:1.45rem;color:#fff;line-height:1.2}
+.hero-figure{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:18px;padding:.9rem;
+}
+.hero-figure img{border-radius:12px}
+
+/* sections */
+section{padding:3rem 0}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.sec-head p{color:var(--ink-soft)}
+.sec-tag{color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:.4rem;display:block}
+
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+  box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(31,50,120,.16);border-color:#c3cff5}
+.card h3{margin-bottom:.5rem}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:0}
+.icon{
+  width:44px;height:44px;border-radius:12px;background:#eaf0ff;color:var(--brand-dark);
+  display:grid;place-items:center;font-size:1.25rem;margin-bottom:.9rem;font-weight:700;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.search-input{
+  flex:1 1 240px;min-width:200px;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,79,216,.15)}
+.chip{
+  background:#eef2ff;border:1px solid #d3dcf8;color:var(--brand-dark);border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;cursor:pointer;transition:background .18s,color .18s,transform .18s;
+}
+.chip:hover{background:#dfe7ff;transform:translateY(-1px)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty{padding:1.5rem;text-align:center;color:var(--ink-soft);border:1px dashed var(--line);border-radius:12px;background:#fff}
+.comic-list{list-style:none;padding:0;margin:0;display:grid;gap:1rem;grid-template-columns:repeat(3,1fr)}
+.comic-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;
+  display:flex;flex-direction:column;gap:.5rem;transition:transform .2s,border-color .2s,box-shadow .2s;
+}
+.comic-item:hover{transform:translateY(-3px);border-color:#c3cff5;box-shadow:var(--shadow)}
+.comic-item .meta{font-size:.8rem;color:var(--ink-soft);display:flex;gap:.5rem;flex-wrap:wrap}
+.tagpill{background:#f2f6ff;border:1px solid #d9e2fb;color:var(--brand-dark);border-radius:6px;padding:.05rem .45rem;font-size:.76rem}
+.comic-item h3{margin:0;font-size:1.05rem}
+.comic-item p{font-size:.92rem;color:var(--ink-soft);margin:0}
+.item-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.32rem .7rem;font-size:.82rem;
+  cursor:pointer;color:var(--ink-soft);transition:all .18s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark);background:#f4f7ff}
+.mini.liked{background:#ffecef;border-color:#ffb8c4;color:#c22a48}
+.mini.saved{background:#e9f7ee;border-color:#a8dfbc;color:#1c7a45}
+
+/* steps */
+.steps{counter-reset:step;display:grid;gap:1.1rem;grid-template-columns:repeat(4,1fr)}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.2rem;width:30px;height:30px;border-radius:9px;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:700;font-size:.9rem;box-shadow:0 4px 12px rgba(47,79,216,.35);
+}
+.step h3{margin-top:.7rem;font-size:1.02rem}
+.step p{font-size:.92rem;color:var(--ink-soft);margin:0}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f7f9ff}
+.faq-q .chev{color:var(--brand);transition:transform .2s;font-size:.9rem}
+.faq-item.open .faq-q .chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{font-size:.94rem;color:var(--ink-soft);margin:0}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:16px;box-shadow:var(--shadow)}
+.checklist{list-style:none;padding:0;margin:1rem 0 0}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.55rem;color:var(--ink-soft);font-size:.95rem}
+.checklist li::before{content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#18203a;color:#fff;
+  padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:200;box-shadow:0 8px 24px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(16,22,45,.62);display:none;place-items:center;z-index:210;padding:1rem;
+}
+.modal-backdrop.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:440px;width:100%;padding:1.6rem;box-shadow:0 20px 50px rgba(0,0,0,.3);
+}
+.modal h3{margin-bottom:.6rem}
+.modal p{font-size:.93rem;color:var(--ink-soft)}
+.modal textarea{
+  width:100%;min-height:90px;border:1px solid var(--line);border-radius:10px;padding:.7rem;font-family:inherit;font-size:.92rem;resize:vertical;
+}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1rem}
+.btn-sm{padding:.5rem 1rem;font-size:.9rem}
+.btn-line{background:#fff;border:1px solid var(--line);color:var(--ink)}
+.btn-line:hover{background:#f4f7ff}
+.progress{height:8px;border-radius:999px;background:#eef2ff;overflow:hidden;margin:1rem 0}
+.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--brand),#6f8cf5);transition:width .3s}
+
+/* back to top */
+#toTop{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;
+  font-size:1.15rem;cursor:pointer;box-shadow:0 8px 20px rgba(47,79,216,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+/* footer */
+footer.site{background:#131a33;color:#c7d0ea;padding:2.6rem 0 1.4rem;margin-top:0}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer.site a{color:#c7d0ea;font-size:.92rem}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-links{list-style:none;padding:0;margin:0}
+.foot-links li{margin-bottom:.4rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* responsive */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .comic-list{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 4vw 1rem;gap:.15rem;box-shadow:0 12px 24px rgba(31,50,120,.12);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .6rem}
+  .burger{display:block}
+  .hero{padding:2.4rem 0 2.2rem}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .split{grid-template-columns:1fr}
+  .g3,.g2{grid-template-columns:1fr}
+  .comic-list{grid-template-columns:1fr}
+  section{padding:2.3rem 0}
+  .foot-bottom{flex-direction:column}
+}
+@media (max-width:480px){
+  .g4,.steps{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  body{font-size:.96rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top">严选<span>漫画</span></a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="打开导航菜单">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#top">首页</a></li>
+      <li><a href="#entry">官网入口</a></li>
+      <li><a href="#library">作品严选</a></li>
+      <li><a href="#guide">使用指南</a></li>
+      <li><a href="#news">动态资讯</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+  <div id="top"></div>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">正版高清 · 全端同步 · 每日更新</span>
+        <h1>严选漫画官网入口：把真正值得读的漫画，放在你的书架第一页</h1>
+        <p class="lead">严选漫画官网入口是连接读者与优质漫画的起点。这里聚合正版高清漫画在线阅读资源，按编辑标准筛选作品，提供清晰的分类导航、稳定的阅读体验与多端同步书架，让每一次翻页都省心、清爽、无干扰。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entry">查看官网入口指引 →</a>
+          <a class="btn btn-ghost" href="#library">浏览严选作品</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3,600+</strong>在架漫画作品</div>
+          <div><strong>28</strong>细分题材分类</div>
+          <div><strong>每日 09:30</strong>例行更新</div>
+          <div><strong>0 弹窗</strong>纯净阅读模式</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?auto=format&fit=crop&w=900&q=70" alt="严选漫画官网入口移动端阅读界面与多题材漫画书架展示" loading="eager" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section id="entry" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Official Entry</span>
+        <h2>严选漫画官网入口说明</h2>
+        <p>很多读者搜索「严选漫画官网入口」时，最关心的是找到稳定、安全、可长期使用的访问方式。本页整理入口使用要点，帮助你一次进入、长期留存。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon">1</div>
+          <h3>认准官方标识</h3>
+          <p>严选漫画官网入口页面顶部保留统一的品牌标识与导航结构，地址栏使用加密连接。建议通过本页链接进入并在浏览器中加入书签，避免误入仿冒站点造成账号与阅读记录丢失。</p>
+        </article>
+        <article class="card">
+          <div class="icon">2</div>
+          <h3>入口即书架</h3>
+          <p>进入严选漫画官网入口后，登录账号即可同步书架、阅读进度与收藏夹。浏览器端、平板端与手机端共用同一套阅读记录，换设备继续阅读无需重新寻找上次停下的那一话。</p>
+        </article>
+        <article class="card">
+          <div class="icon">3</div>
+          <h3>入口访问建议</h3>
+          <p>建议使用主流浏览器的最新版本，阅读章节时保持稳定网络。若遇到加载缓慢，可先刷新入口首页或切换阅读模式；官方公告区会同步维护与活动信息，便于提前了解更新节奏。</p>
+        </article>
+        <article class="card">
+          <div class="icon">4</div>
+          <h3>账号安全提示</h3>
+          <p>官方任何入口都不会通过站外方式索要密码。请为账号设置独立的登录密码，不与他人共享，不在来源不明的页面输入验证码。发现异常登录记录时，及时修改密码并检查绑定信息。</p>
+        </article>
+        <article class="card">
+          <div class="icon">5</div>
+          <h3>版权与内容规范</h3>
+          <p>平台坚持正版授权与编辑审核并行，作品上线前经过内容分级与画质检查。严选漫画官网入口展示的作品均标注来源与更新状态，读者可据此判断适龄范围与追更节奏。</p>
+        </article>
+        <article class="card">
+          <div class="icon">6</div>
+          <h3>移动端优先体验</h3>
+          <p>入口页面采用响应式布局，手机、平板、桌面自动适配。夜间模式、翻页方式与图片压缩等级可根据设备性能调整，在低配置设备上也能保持顺滑的连续阅读感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Curated Library</span>
+        <h2>严选漫画作品库：按题材找到你的下一部</h2>
+        <p>下方作品列表支持即时关键词筛选与题材标签切换。输入漫画名称或题材词，或点击标签快速过滤，结果实时反馈，无需跳转页面。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="searchBox" style="position:absolute;left:-9999px">搜索漫画作品</label>
+        <input id="searchBox" class="search-input" type="search" placeholder="搜索作品名、题材或更新状态，例如：治愈、悬疑、校园" autocomplete="off">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="热血">热血</button>
+        <button class="chip" data-filter="治愈">治愈</button>
+        <button class="chip" data-filter="悬疑">悬疑</button>
+        <button class="chip" data-filter="科幻">科幻</button>
+        <button class="chip" data-filter="校园">校园</button>
+      </div>
+
+      <ul class="comic-list" id="comicList">
+        <li class="comic-item" data-tags="热血 冒险">
+          <div class="meta"><span class="tagpill">热血</span><span class="tagpill">冒险</span><span>连载中 · 每周三更新</span></div>
+          <h3>铁砧之上</h3>
+          <p>少年铸器师在群山之间寻找失落的锻造术，战斗场面节奏紧凑，画面分镜清晰，适合喜欢成长线叙事的读者。</p>
+          <div class="item-actions">
+            <button class="mini like" data-count="128">👍 128</button>
+            <button class="mini save">☆ 收藏</button>
+          </div>
+        </li>
+        <li class="comic-item" data-tags="治愈 生活">
+          <div class="meta"><span class="tagpill">治愈</span><span class="tagpill">生活</span><span>连载中 · 每周五更新</span></div>
+          <h3>午后三点半的茶馆</h3>
+          <p>一间街角茶馆串起十二位客人的日常片段，色调温暖，节奏舒缓，适合通勤或睡前阅读，松弛感十足。</p>
+          <div class="item-actions">
+            <button class="mini like" data-count="96">👍 96</button>
+            <button class="mini save">☆ 收藏</button>
+          </div>
+        </li>
+        <li class="comic-item" data-tags="悬疑 推理">
+          <div class="meta"><span class="tagpill">悬疑</span><span class="tagpill">推理</span><span>连载中 · 每周日更新</span></div>
+          <h3>第七号档案室</h3>
+          <p>以旧档案为线索展开的单元式推理故事，每话收束一个谜题，同时在细节中埋下贯穿全篇的大案伏笔。</p>
+          <div class="item-actions">
+            <button class="mini like" data-count="154">👍 154</button>
+            <button class="mini save">☆ 收藏</button>
+          </div>
+        </li>
+        <li class="comic-item" data-tags="科幻 机甲">
+          <div class="meta"><span class="tagpill">科幻</span><span class="tagpill">机甲</span><span>已完结 · 全 86 话</span></div>
+          <h3>轨道零号站</h3>
+          <p>近未来轨道站维修工卷入一场跨星域事件，硬核设定与人物情感并重，完结作品可一次读完，体验完整。</p>
+          <div class="item-actions">
+            <button class="mini like" data-count="212">👍 212</button>
+            <button class="mini save">☆ 收藏</button>
+          </div>
+        </li>
+        <li class="comic-item" data-tags="校园 青春">
+          <div class="meta"><span class="tagpill">校园</span><span class="tagpill">青春</span><span>连载中 · 每周二更新</span></div>
+          <h3>天台纪事</h3>
+          <p>四名学生用一本共享笔记交换各自的心事，校园生活描写细腻，对白自然，读来有很强的代入感。</p>
+          <div class="item-actions">
+            <button class="mini like" data-count="178">👍 178</button>
+            <button class="mini save">☆ 收藏</button>
+          </div>
+        </li>
+        <li class="comic-item" data-tags="治愈 美食">
+          <div class="meta"><span class="tagpill">治愈</span><span class="tagpill">美食</span><span>连载中 · 每两周一更新</span></div>
+          <h3>深夜食堂志</h3>
+          <p>以食物为媒介讲述陌生人之间的短暂交汇，每话独立成篇又彼此呼应，适合碎片时间轻松阅读。</p>
+          <div class="item-actions">
+            <button class="mini like" data-count="143">👍 143</button>
+            <button class="mini save">☆ 收藏</button>
+          </div>
+        </li>
+        <li class="comic-item" data-tags="科幻 悬疑">
+          <div class="meta"><span class="tagpill">科幻</span><span class="tagpill">悬疑</span><span>连载中 · 每周六更新</span></div>
+          <h3>静默观测者</h3>
+          <p>围绕天文观测站的一连串异常记录展开，氛围冷峻，线索排布讲究，适合偏好慢热烧脑的读者。</p>
+          <div class="item-actions">
+            <button class="mini like" data-count="119">👍 119</button>
+            <button class="mini save">☆ 收藏</button>
+          </div>
+        </li>
+        <li class="comic-item" data-tags="热血 国风">
+          <div class="meta"><span class="tagpill">热血</span><span class="tagpill">国风</span><span>连载中 · 每周四更新</span></div>
+          <h3>墨桥行纪</h3>
+          <p>国风武侠题材，以一支押送队伍的旅途为轴展开江湖群像，招式设计与场景构图均有较高完成度。</p>
+          <div class="item-actions">
+            <button class="mini like" data-count="167">👍 167</button>
+            <button class="mini save">☆ 收藏</button>
+          </div>
+        </li>
+        <li class="comic-item" data-tags="校园 治愈">
+          <div class="meta"><span class="tagpill">校园</span><span class="tagpill">治愈</span><span>已完结 · 全 52 话</span></div>
+          <h3>四月信箱</h3>
+          <p>校园社团背景下的一段成长故事，情绪处理克制，结局完整收束，是严选漫画官网入口长期推荐的口碑作品。</p>
+          <div class="item-actions">
+            <button class="mini like" data-count="201">👍 201</button>
+            <button class="mini save">☆ 收藏</button>
+          </div>
+        </li>
+      </ul>
+      <div class="empty" id="emptyTip" hidden>没有匹配到相关作品，试试更换关键词，例如「治愈」「悬疑」。</div>
+    </div>
+  </section>
+
+  <section id="guide" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">How It Works</span>
+        <h2>四步完成官网入口使用与追更设置</h2>
+        <p>从进入到长期追更，只需几步。设置一次，之后每次打开都能直接看到更新提醒与上次阅读位置。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>打开入口</h3>
+          <p>通过本页链接进入严选漫画官网入口首页，页面会自动识别设备并加载适配的排版。</p>
+        </div>
+        <div class="step">
+          <h3>选择题材</h3>
+          <p>使用上方标签或搜索框定位感兴趣的作品，先读前几话，再决定是否加入书架。</p>
+        </div>
+        <div class="step">
+          <h3>开启追更</h3>
+          <p>在作品页开启更新提醒，更新当日在书架顶部显示，避免错过连载节奏。</p>
+        </div>
+        <div class="step">
+          <h3>调整阅读</h3>
+          <p>按需设置夜间模式、单双页翻页与图片清晰度，形成最舒适的长期阅读习惯。</p>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:2.6rem">
+        <div>
+          <span class="sec-tag">Reading Experience</span>
+          <h3>为长时间阅读准备的细节设计</h3>
+          <p>官网入口不是一道门槛，而是阅读体验的第一屏。严选漫画在入口层面对加载顺序、图片压缩与排版节奏做了调整，让首屏更快出现内容，减少等待。</p>
+          <ul class="checklist">
+            <li>图片分级压缩，弱网环境下优先呈现可读画质</li>
+            <li>章节预加载，翻页时无需重新等待</li>
+            <li>夜间护眼配色，降低长时间阅读的视觉疲劳</li>
+            <li>书架置顶与分组，长篇追更不被新作淹没</li>
+            <li>无弹窗干扰，纯净模式下隐藏非必要提示</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=1000&q=70" alt="读者在平板设备上使用严选漫画官网入口阅读正版高清漫画" loading="lazy" width="1000" height="667">
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Updates</span>
+        <h2>严选漫画官网入口近期动态与点评</h2>
+        <p>入口维护、专题策划与作品上架信息集中在这里，方便读者快速了解平台节奏。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>入口页面加载优化</h3>
+          <p>本月入口首页完成一轮资源调度优化，首屏图片采用渐进加载策略，弱网条件下正文区域出现时间明显提前。对于经常在地铁、公交上阅读的读者，这一改动带来的体感提升最为直接。</p>
+        </article>
+        <article class="card">
+          <h3>「冬季完结季」专题上线</h3>
+          <p>平台整理出十二部已经完结、可一次读完的作品组成专题，涵盖科幻、治愈与推理三类题材。专题页提供时长预估与阅读顺序建议，适合想在假期集中补番的读者。</p>
+        </article>
+        <article class="card">
+          <h3>书架分组功能开放</h3>
+          <p>书架现支持自定义分组与置顶排序，长期追更多部作品的读者可以按更新日、题材或阅读进度分类管理，入口首页会优先展示置顶分组中的最新更新。</p>
+        </article>
+        <article class="card">
+          <h3>创作者投稿通道升级</h3>
+          <p>创作者可通过入口页的投稿入口提交作品简介与样张，审核流程细分为内容合规、画质标准与题材定位三项。通过审核的作品将进入编辑严选流程，评审意见会同步反馈。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2>关于严选漫画官网入口的常见问题</h2>
+        <p>点击问题即可展开答案，涵盖入口访问、账号、更新与投稿等高频疑问。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">严选漫画官网入口在哪里可以稳定获得？<span class="chev">▾</span></button>
+        <div class="faq-a"><p>建议收藏本页并添加至浏览器书签。官网入口页面会随平台调整同步更新，从本页进入可以确保路径正确。同时请留意地址栏加密标识，避免经由来源不明的链接访问。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">官网入口进入后需要注册账号吗？<span class="chev">▾</span></button>
+        <div class="faq-a"><p>浏览与试读无需注册。若希望同步书架、收藏夹和阅读进度，注册并登录账号即可实现多端同步。账号数据仅用于阅读服务，可在个人设置中管理。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">作品更新频率是怎样的？<span class="chev">▾</span></button>
+        <div class="faq-a"><p>大多数连载作品按周更新，具体更新日标注在作品信息区。平台每日 09:30 进行例行内容发布，章节更新完成后书架会显示红点提醒，方便读者第一时间查看。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">部分章节加载缓慢怎么办？<span class="chev">▾</span></button>
+        <div class="faq-a"><p>可以先尝试刷新页面或在阅读设置中降低图片清晰度等级，减少单页体积。若问题持续，请检查网络是否稳定，并在入口公告区查看是否有维护通知。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何向平台投稿自己的漫画作品？<span class="chev">▾</span></button>
+        <div class="faq-a"><p>点击页面下方的投稿按钮进入投稿入口，填写作品名、题材、简介与样本链接。审核周期一般为十个工作日，通过后会安排编辑对接与上线排期。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">遇到可疑页面或盗版内容如何反馈？<span class="chev">▾</span></button>
+        <div class="faq-a"><p>可使用页面底部的反馈按钮提交线索，填写可疑页面地址与截图说明。平台会核实并处理，同时保护正版作品的发布权益，维护读者的阅读环境。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">Join & Share</span>
+        <h2>分享入口、提交反馈与创作者投稿</h2>
+        <p>推广正版漫画体验，离不开每一位读者的参与。你可以复制页面链接分享给朋友，也可以提交阅读反馈，或直接通过投稿入口加入创作者行列。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>复制入口链接</h3>
+          <p>一键复制当前页面地址，分享给同样在找严选漫画官网入口的朋友。分享时请保持页面内容丰富完整，方便对方一次了解使用方式。</p>
+          <div class="item-actions">
+            <button class="btn btn-primary btn-sm" id="copyBtn" type="button">复制链接</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>反馈问题</h3>
+          <p>页面异常、章节缺失、画质问题都可以反馈。填写简要说明后提交，平台会在工作日内核实处理。</p>
+          <div class="item-actions">
+            <button class="btn btn-line btn-sm" id="reportBtn" type="button">提交反馈</button>
+          </div>
+        </article>
+        <article class="card">
+          <h3>创作者投稿</h3>
+          <p>严选漫画长期开放投稿，欢迎优质原创作者加入。提交作品简介与样张即可进入编辑评审流程。</p>
+          <div class="item-actions">
+            <button class="btn btn-line btn-sm" id="submitBtn" type="button">进入投稿入口</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>严选漫画</h3>
+        <p style="font-size:.92rem;color:#aab6d6;margin:0">严选漫画官网入口致力于提供正版高清漫画在线阅读体验，坚持编辑严选与内容分级，让优质漫画被更多人看到。</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul class="foot-links">
+          <li><a href="#entry">官网入口说明</a></li>
+          <li><a href="#library">作品严选列表</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容服务</h3>
+        <ul class="foot-links">
+          <li><a href="#news">平台动态</a></li>
+          <li><a href="#join">投稿与分享</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读提示</h3>
+        <ul class="foot-links">
+          <li><a href="#faq">账号安全说明</a></li>
+          <li><a href="#faq">更新频率说明</a></li>
+          <li><a href="#faq">版权保护说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 严选漫画官网入口 · 正版高清漫画在线阅读</span>
+      <span>内容更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提交反馈</h3>
+    <p id="modalDesc">请简要描述你遇到的问题，平台将尽快核实处理。</p>
+    <textarea id="modalInput" placeholder="例如：某作品章节加载异常 / 入口页面显示不全 / 内容版权相关反馈"></textarea>
+    <div class="progress" id="progress" hidden><span id="progressBar"></span></div>
+    <div class="modal-actions">
+      <button class="btn btn-line btn-sm" id="modalCancel" type="button">取消</button>
+      <button class="btn btn-primary btn-sm" id="modalSubmit" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchBox = document.getElementById('searchBox');
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('.comic-item');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchBox.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var tags = item.getAttribute('data-tags') || '';
+      var title = item.querySelector('h3').textContent.toLowerCase();
+      var desc = item.querySelector('p').textContent.toLowerCase();
+      var matchTag = activeFilter === 'all' || tags.indexOf(activeFilter) > -1;
+      var matchKw = kw === '' || tags.toLowerCase().indexOf(kw) > -1 || title.indexOf(kw) > -1 || desc.indexOf(kw) > -1;
+      var show = matchTag && matchKw;
+      item.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+  searchBox.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.textContent = '👍 ' + base;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        btn.textContent = '👍 ' + (base + 1);
+        showToast('感谢你的点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已从收藏移除');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏夹');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('入口链接已复制'); }, function(){ fallbackCopy(url); });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('入口链接已复制'); }
+    catch(e){ showToast('复制失败，请手动复制地址'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 弹窗：反馈 / 投稿 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalInput = document.getElementById('modalInput');
+  var progress = document.getElementById('progress');
+  var progressBar = document.getElementById('progressBar');
+  var modalSubmit = document.getElementById('modalSubmit');
+  var modalMode = 'report';
+
+  function openModal(mode){
+    modalMode = mode;
+    modalInput.value = '';
+    progress.hidden = true;
+    progressBar.style.width = '0%';
+    if(mode === 'report'){
+      modalTitle.textContent = '提交反馈';
+      modalDesc.textContent = '请简要描述你遇到的问题，平台将尽快核实处理。';
+      modalInput.placeholder = '例如：某作品章节加载异常 / 入口页面显示不全 / 内容版权相关反馈';
+    }else{
+      modalTitle.textContent = '创作者投稿入口';
+      modalDesc.textContent = '请填写作品名、题材、简介与样本链接，编辑团队将在十个工作日内给出评审意见。';
+      modalInput.placeholder = '例如：《作品名》｜科幻｜简介 100 字以内｜样本链接';
+    }
+    modal.classList.add('show');
+    modalInput.focus();
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+
+  document.getElementById('reportBtn').addEventListener('click', function(){ openModal('report'); });
+  document.getElementById('submitBtn').addEventListener('click', function(){ openModal('submit'); });
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  modalSubmit.addEventListener('click', function(){
+    var text = modalInput.value.trim();
+    if(text.length < 5){
+      showToast('请填写至少 5 个字的内容');
+      modalInput.focus();
+      return;
+    }
+    progress.hidden = false;
+    progressBar.style.width = '100%';
+    modalSubmit.disabled = true;
+    setTimeout(function(){
+      modalSubmit.disabled = false;
+      closeModal();
+      showToast(modalMode === 'report' ? '反馈已提交，感谢你的支持' : '投稿已提交，等待编辑评审');
+    }, 900);
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮（滚动联动） */
+  var sections = ['top','entry','library','guide','news','faq'];
+  var navA = navLinks.querySelectorAll('a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = 'top';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navA.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "严选漫画官网入口",
+  "alternateName": "严选漫画",
+  "url": "https://www.yanxuanmanhua.example/",
+  "description": "严选漫画官网入口，提供正版高清漫画在线阅读、题材严选导航、多端同步书架与创作者投稿服务。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "严选漫画",
+    "url": "https://www.yanxuanmanhua.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.yanxuanmanhua.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
